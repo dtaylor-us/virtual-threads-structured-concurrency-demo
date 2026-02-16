@@ -1,6 +1,6 @@
 # MISO Grid Operations Dashboard
 
-A demonstration Spring Boot application showcasing **Virtual Threads** and **Structured Concurrency** in the context of electrical grid operations. Built for an architecture summit presentation comparing three concurrency strategies: sequential execution, virtual threads, and structured concurrency.
+A demonstration Spring Boot application showcasing **Virtual Threads** and **Structured Concurrency** in the context of electrical grid operations. Compares three concurrency strategies: sequential execution, virtual threads, and structured concurrency.
 
 ## Tech Stack
 
